@@ -6,6 +6,7 @@ export interface ProjectItem {
   liveUrl: string;
   imageUrl: string;
   accentTone: string;
+  floatingBadge?: string;
 }
 
 export interface SkillDetail {
@@ -60,7 +61,7 @@ export const FEATURED_PROJECTS: ProjectItem[] = [
     category: 'Luxury Accessories, Bags & Custom Perfumes E-Commerce',
     description:
       'Bespoke luxury e-commerce storefront featuring custom perfume curation, smooth cart architecture, and editorial product presentation.',
-    liveUrl: 'https://vercel.app',
+    liveUrl: 'https://alba-store-nu.vercel.app/',
     imageUrl: '/src/assets/images/project_alba_store_1796817396006.jpg',
     accentTone: 'from-[#FDF2F4] via-[#FCE7F3] to-[#FFF5F7]',
   },
@@ -70,19 +71,19 @@ export const FEATURED_PROJECTS: ProjectItem[] = [
     category: 'Modern Cosmetics & Skincare Storefront',
     description:
       'Elevated beauty retail experience designed around luminous product photography, intuitive shade & formula discovery, and high-converting checkout.',
-    liveUrl: 'https://lovable.app',
-    imageUrl: '/src/assets/images/project_lumina_beauty_1796817395285.jpg',
+    liveUrl: 'https://lumina-shade-and-glow.vercel.app/',
+    imageUrl: '/src/assets/images/project_lumina_rose_gold_marble_1796828007944.jpg',
     accentTone: 'from-[#FFF1F5] via-[#FDF2F4] to-[#FCE7F3]',
   },
   {
     id: 'happiness-company',
     title: 'Happiness Company',
-    category: 'Brand & Lifestyle Web Experience',
+    category: 'Luxury Resort Entertainment & Beach Holidays',
     description:
-      'Warm, tactile lifestyle brand showcase blending serene whitespace, refined editorial typography, and storytelling motion.',
-    liveUrl: 'https://github.com',
-    imageUrl: '/src/assets/images/project_happiness_company_1796817395588.jpg',
-    accentTone: 'from-[#FDF2F4] via-[#FFF7FA] to-[#FBCFE8]/30',
+      'Vibrant, sun-drenched resort entertainment and coastal holiday experience blending serene turquoise aesthetics with joyful activity discovery.',
+    liveUrl: 'https://code-desk-web.github.io/Happiness-Company/',
+    imageUrl: '/src/assets/images/project_happiness_center_bokeh_1796827779550.jpg',
+    accentTone: 'from-[#E0F7FA] via-[#FDF2F4] to-[#FCE7F3]',
   },
   {
     id: 'daily-messages',
@@ -90,8 +91,8 @@ export const FEATURED_PROJECTS: ProjectItem[] = [
     category: 'Interactive Minimalist Web App',
     description:
       'Calm, poetic daily reflection web application with crisp typographic rhythm, tactile micro-interactions, and distraction-free reading.',
-    liveUrl: 'https://github.com',
-    imageUrl: '/src/assets/images/project_daily_messages_1796817397082.jpg',
+    liveUrl: 'https://daily-message-for-you.vercel.app/',
+    imageUrl: '/src/assets/images/project_daily_messages_3d_envelope_1796826567382.jpg',
     accentTone: 'from-[#FFF5F7] via-[#FDF2F4] to-[#FCE7F3]',
   },
 ];

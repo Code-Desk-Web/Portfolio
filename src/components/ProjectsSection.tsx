@@ -72,6 +72,11 @@ export function ProjectsSection() {
                   className={`h-full w-full bg-gradient-to-br ${project.accentTone}`}
                   imgClassName="h-full w-full object-cover transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-[1.04]"
                 />
+                {project.floatingBadge && (
+                  <span className="pointer-events-none absolute top-2.5 left-2.5 z-10 inline-flex items-center rounded-full border border-[rgba(244,114,182,0.3)] bg-white/88 px-2.5 py-1 text-[9px] font-medium tracking-wide text-[#1F172A] shadow-[0_8px_20px_-6px_rgba(31,23,42,0.18)] backdrop-blur-md sm:top-4 sm:left-4 sm:px-3.5 sm:py-1.5 sm:text-xs">
+                    {project.floatingBadge}
+                  </span>
+                )}
                 <div
                   aria-hidden="true"
                   className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#1F172A]/12 via-transparent to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100"
