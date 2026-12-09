@@ -1,0 +1,142 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Lora", Georgia, serif;
+  --font-sans: "Outfit", -apple-system, BlinkMacSystemFont, sans-serif;
+  --color-blush: #FDF2F4;
+  --color-rose-pastel: #F472B6;
+  --color-rose-vivid: #EC4899;
+  --color-plum-ink: #1F172A;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    letter-spacing: 0.012em;
+    color: #1F172A;
+    background-color: #FFFFFF;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: #FFFFFF;
+    color: #1F172A;
+  }
+
+  ::selection {
+    background-color: #FCE7F3;
+    color: #1F172A;
+  }
+}
+
+@keyframes float-gentle {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes float-cloud-slow {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-14px);
+  }
+}
+
+@keyframes float-cloud-mid {
+  0%, 100% {
+    transform: translateY(-4px);
+  }
+  50% {
+    transform: translateY(10px);
+  }
+}
+
+@keyframes float-cloud-drift {
+  0%, 100% {
+    transform: translateY(2px);
+  }
+  50% {
+    transform: translateY(-12px);
+  }
+}
+
+@keyframes float-drift-ne {
+  0%, 100% {
+    transform: translate(0px, 0px) rotate(-2deg);
+  }
+  50% {
+    transform: translate(6px, -13px) rotate(3deg);
+  }
+}
+
+@keyframes float-drift-nw {
+  0%, 100% {
+    transform: translate(0px, -2px) rotate(2deg);
+  }
+  50% {
+    transform: translate(-7px, 11px) rotate(-3deg);
+  }
+}
+
+@keyframes breathe-glow {
+  0%, 100% {
+    opacity: 0.65;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.92;
+    transform: scale(1.06);
+  }
+}
+
+.animate-float-gentle {
+  animation: float-gentle 6s ease-in-out infinite;
+}
+
+.animate-float-cloud-slow {
+  animation: float-cloud-slow 7.5s ease-in-out infinite;
+}
+
+.animate-float-cloud-mid {
+  animation: float-cloud-mid 6.2s ease-in-out infinite;
+}
+
+.animate-float-cloud-drift {
+  animation: float-cloud-drift 8.4s ease-in-out infinite;
+}
+
+.animate-float-drift-ne {
+  animation: float-drift-ne 7.2s ease-in-out infinite;
+}
+
+.animate-float-drift-nw {
+  animation: float-drift-nw 6.8s ease-in-out infinite;
+}
+
+.animate-breathe-glow {
+  animation: breathe-glow 7s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .animate-float-gentle,
+  .animate-float-cloud-slow,
+  .animate-float-cloud-mid,
+  .animate-float-cloud-drift,
+  .animate-float-drift-ne,
+  .animate-float-drift-nw,
+  .animate-breathe-glow {
+    animation: none;
+  }
+}

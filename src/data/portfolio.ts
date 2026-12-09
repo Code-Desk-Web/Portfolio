@@ -1,0 +1,192 @@
+export interface ProjectItem {
+  id: string;
+  title: string;
+  category: string;
+  description: string;
+  liveUrl: string;
+  imageUrl: string;
+  accentTone: string;
+}
+
+export interface SkillDetail {
+  name: string;
+  summary: string;
+}
+
+export interface SkillGroup {
+  id: string;
+  title: string;
+  subtitle: string;
+  skills: SkillDetail[];
+}
+
+export interface NavLinkItem {
+  id: 'home' | 'about' | 'projects' | 'skills' | 'contact';
+  label: string;
+}
+
+/**
+ * Easy Photo & Link Configuration
+ * Replace `heroPhoto` or `aboutPhoto` with Nada's real portrait URLs anytime.
+ */
+export const PORTFOLIO_PHOTOS = {
+  // Replace with Nada's high-resolution hero portrait URL
+  heroPhoto: '/assets/aistudio/download_8b3cbfb9.jpg',
+  // Replace with Nada's circular profile photo URL for the About section
+  aboutPhoto: '/assets/aistudio/download_8b3cbfb9.jpg',
+};
+
+export const CONTACT_LINKS = {
+  // Replace with Nada's exact WhatsApp link including country code, e.g. 'https://wa.me/2010XXXXXXXX'
+  whatsappUrl: 'https://wa.me',
+  facebookUrl: 'https://facebook.com',
+  instagramUrl: 'https://instagram.com',
+  linkedinUrl: 'https://linkedin.com',
+  githubUrl: 'https://github.com',
+};
+
+export const NAV_LINKS: NavLinkItem[] = [
+  { id: 'home', label: 'Home' },
+  { id: 'about', label: 'About' },
+  { id: 'projects', label: 'Projects' },
+  { id: 'skills', label: 'Skills' },
+  { id: 'contact', label: 'Contact' },
+];
+
+export const FEATURED_PROJECTS: ProjectItem[] = [
+  {
+    id: 'alba-store',
+    title: 'Alba Store',
+    category: 'Luxury Accessories, Bags & Custom Perfumes E-Commerce',
+    description:
+      'Bespoke luxury e-commerce storefront featuring custom perfume curation, smooth cart architecture, and editorial product presentation.',
+    liveUrl: 'https://vercel.app',
+    imageUrl: '/src/assets/images/project_alba_store_1796817396006.jpg',
+    accentTone: 'from-[#FDF2F4] via-[#FCE7F3] to-[#FFF5F7]',
+  },
+  {
+    id: 'lumina-beauty',
+    title: 'Lumina Beauty',
+    category: 'Modern Cosmetics & Skincare Storefront',
+    description:
+      'Elevated beauty retail experience designed around luminous product photography, intuitive shade & formula discovery, and high-converting checkout.',
+    liveUrl: 'https://lovable.app',
+    imageUrl: '/src/assets/images/project_lumina_beauty_1796817395285.jpg',
+    accentTone: 'from-[#FFF1F5] via-[#FDF2F4] to-[#FCE7F3]',
+  },
+  {
+    id: 'happiness-company',
+    title: 'Happiness Company',
+    category: 'Brand & Lifestyle Web Experience',
+    description:
+      'Warm, tactile lifestyle brand showcase blending serene whitespace, refined editorial typography, and storytelling motion.',
+    liveUrl: 'https://github.com',
+    imageUrl: '/src/assets/images/project_happiness_company_1796817395588.jpg',
+    accentTone: 'from-[#FDF2F4] via-[#FFF7FA] to-[#FBCFE8]/30',
+  },
+  {
+    id: 'daily-messages',
+    title: 'Daily Messages',
+    category: 'Interactive Minimalist Web App',
+    description:
+      'Calm, poetic daily reflection web application with crisp typographic rhythm, tactile micro-interactions, and distraction-free reading.',
+    liveUrl: 'https://github.com',
+    imageUrl: '/src/assets/images/project_daily_messages_1796817397082.jpg',
+    accentTone: 'from-[#FFF5F7] via-[#FDF2F4] to-[#FCE7F3]',
+  },
+];
+
+export const SKILL_GROUPS: SkillGroup[] = [
+  {
+    id: 'frontend',
+    title: 'Frontend Development',
+    subtitle: 'Clean, scalable architecture with type-safe UI engineering',
+    skills: [
+      {
+        name: 'React',
+        summary: 'Component-driven interfaces with predictable state and smooth rendering.',
+      },
+      {
+        name: 'TypeScript',
+        summary: 'Strict type safety for maintainable storefronts and complex web apps.',
+      },
+      {
+        name: 'Next.js',
+        summary: 'Fast, SEO-friendly routing and production-ready web architectures.',
+      },
+      {
+        name: 'HTML5',
+        summary: 'Semantic, accessible markup structured for speed and clarity.',
+      },
+      {
+        name: 'CSS3',
+        summary: 'Refined glassmorphism, fluid grids, and editorial visual precision.',
+      },
+      {
+        name: 'Tailwind CSS',
+        summary: 'Cohesive design systems built rapidly with disciplined spacing tokens.',
+      },
+    ],
+  },
+  {
+    id: 'ui-motion',
+    title: 'UI/UX & Motion',
+    subtitle: 'Editorial hierarchy paired with purposeful micro-interactions',
+    skills: [
+      {
+        name: 'Responsive Web Design',
+        summary: 'Seamless layouts balanced from mobile screens to 1440px+ viewports.',
+      },
+      {
+        name: 'Framer Motion Animations',
+        summary: 'Buttery-smooth scroll reveals, shared layout indicators, and gentle transitions.',
+      },
+      {
+        name: 'Interactive Prototyping',
+        summary: 'Translating brand concepts into tactile, testable browser experiences.',
+      },
+      {
+        name: 'Modern Typography',
+        summary: 'Pairing expressive editorial serifs with crisp geometric body type.',
+      },
+    ],
+  },
+  {
+    id: 'ecommerce',
+    title: 'E-Commerce & Web Apps',
+    subtitle: 'Conversion-focused digital stores and custom workflows',
+    skills: [
+      {
+        name: 'Shopping Cart Systems',
+        summary: 'Frictionless bag drawers, quantity logic, and live subtotal updates.',
+      },
+      {
+        name: 'Admin Dashboards',
+        summary: 'Intuitive inventory, order tracking, and content management views.',
+      },
+      {
+        name: 'Custom Product Configurators',
+        summary: 'Interactive personalization flows for bespoke perfumes and accessories.',
+      },
+    ],
+  },
+  {
+    id: 'tools',
+    title: 'Tools & Deployment',
+    subtitle: 'Modern workflows from version control to global edge delivery',
+    skills: [
+      {
+        name: 'Git & GitHub',
+        summary: 'Clean branching, collaborative code reviews, and reliable version history.',
+      },
+      {
+        name: 'Vercel Deployment',
+        summary: 'Zero-downtime previews and fast global static and edge hosting.',
+      },
+      {
+        name: 'AI-Assisted Rapid Prototyping',
+        summary: 'Accelerating concept-to-production iteration while preserving craft.',
+      },
+    ],
+  },
+];
