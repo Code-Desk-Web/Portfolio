@@ -38,8 +38,7 @@ export const PORTFOLIO_PHOTOS = {
 };
 
 export const CONTACT_LINKS = {
-  // Replace with Nada's exact WhatsApp link including country code, e.g. 'https://wa.me/2010XXXXXXXX'
-  whatsappUrl: 'https://wa.me',
+  whatsappUrl: 'https://wa.me/201091052656',
   facebookUrl: 'https://facebook.com',
   instagramUrl: 'https://instagram.com',
   linkedinUrl: 'https://linkedin.com',
