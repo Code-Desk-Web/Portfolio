@@ -7,6 +7,7 @@ export interface ProjectItem {
   imageUrl: string;
   accentTone: string;
   floatingBadge?: string;
+  tags?: string[];
 }
 
 export interface SkillDetail {
@@ -93,6 +94,17 @@ export const FEATURED_PROJECTS: ProjectItem[] = [
     liveUrl: 'https://daily-message-for-you.vercel.app/',
     imageUrl: '/src/assets/images/project_daily_messages_3d_envelope_1796826567382.jpg',
     accentTone: 'from-[#FFF5F7] via-[#FDF2F4] to-[#FCE7F3]',
+  },
+  {
+    id: 'starlight-catcher',
+    title: 'Starlight Catcher — Interactive Web Game',
+    category: 'Dreamy Night-Sky Browser Game',
+    description:
+      'Interactive night-sky arcade experience built with fluid HTML5 Canvas star physics, responsive controls, and luminous celestial visuals.',
+    liveUrl: 'https://stars-catcher.vercel.app/',
+    imageUrl: '/src/assets/images/project_starlight_catcher_1796906765034.jpg',
+    accentTone: 'from-[#1E1B4B] via-[#312E81] to-[#FCE7F3]',
+    tags: ['React', 'HTML5 Canvas', 'Game Logic'],
   },
 ];
 
