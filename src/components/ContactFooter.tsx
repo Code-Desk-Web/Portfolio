@@ -73,6 +73,7 @@ export function ContactFooter({ onNavigate }: ContactFooterProps) {
                 Social Links
               </h3>
               <ul className="mt-4 flex flex-col gap-3">
+                {/* Temporarily hidden — uncomment (and restore in src/data/portfolio.ts) to re-enable Facebook
                 <li>
                   <a
                     href={CONTACT_LINKS.facebookUrl}
@@ -88,11 +89,13 @@ export function ContactFooter({ onNavigate }: ContactFooterProps) {
                     <span>Facebook</span>
                   </a>
                 </li>
+                */}
                 <li>
                   <a
                     href={CONTACT_LINKS.instagramUrl}
                     target="_blank"
                     rel="noopener noreferrer"
+                    aria-label="Instagram"
                     className="group inline-flex min-h-[36px] items-center gap-3 text-sm text-[#475569] transition-colors hover:text-[#BE185D] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#EC4899]"
                   >
                     <span className="flex h-8 w-8 items-center justify-center rounded-full border border-[rgba(244,114,182,0.25)] bg-white text-[#1F172A] transition-colors group-hover:border-[#EC4899] group-hover:bg-[#FDF2F4] group-hover:text-[#BE185D]">
@@ -164,8 +167,6 @@ export function ContactFooter({ onNavigate }: ContactFooterProps) {
           </div>
 
           <div className="mt-16 flex flex-col items-center justify-between gap-3 border-t border-[rgba(244,114,182,0.16)] pt-8 text-xs text-[#64748B] sm:flex-row">
-            <p>&copy; {new Date().getFullYear()} Nada Ashraf. All rights reserved.</p>
-            <p>Web Development &amp; Editorial Interface Design</p>
           </div>
         </motion.div>
       </div>

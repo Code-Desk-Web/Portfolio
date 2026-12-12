@@ -43,8 +43,8 @@ export const PORTFOLIO_PHOTOS = {
 
 export const CONTACT_LINKS = {
   whatsappUrl: 'https://wa.me/201091052656',
-  facebookUrl: 'https://facebook.com',
-  instagramUrl: 'https://instagram.com',
+  // facebookUrl: 'https://facebook.com',
+  instagramUrl: 'https://www.instagram.com/rebase.studiio/',
   linkedinUrl: 'https://linkedin.com',
   githubUrl: 'https://github.com',
 };

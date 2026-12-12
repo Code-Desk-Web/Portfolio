@@ -16,19 +16,24 @@ export function AboutSection() {
           transition={{ duration: 0.65, ease: [0.16, 1, 0.3, 1] }}
           className="flex flex-col items-center"
         >
-          {/* Circular profile photo with dreamy pink blur/halo glow */}
+          {/* Circular profile photo with subtle soft pink glow, crisp border & soft shadow */}
           <div className="relative mb-10 flex items-center justify-center">
             <div
               aria-hidden="true"
-              className="animate-breathe-glow pointer-events-none absolute -inset-7 rounded-full bg-[radial-gradient(circle,rgba(252,231,243,0.95)_0%,rgba(244,114,182,0.45)_46%,transparent_74%)] blur-2xl"
+              className="animate-breathe-glow pointer-events-none absolute -inset-4 rounded-full bg-[radial-gradient(circle,rgba(252,231,243,0.75)_0%,rgba(244,114,182,0.24)_52%,transparent_76%)] blur-md"
             />
-            <div className="relative rounded-full border-2 border-[rgba(244,114,182,0.35)] bg-white p-1.5 shadow-[0_0_50px_rgba(244,114,182,0.35)]">
+            <div className="relative rounded-full border-2 border-[rgba(244,114,182,0.35)] bg-white p-1.5 shadow-[0_14px_36px_-10px_rgba(244,114,182,0.32)]">
               <ResilientImage
                 src={PORTFOLIO_PHOTOS.aboutPhoto}
                 alt="Nada Ashraf profile photo"
                 fallbackTitle="NA"
-                className="h-44 w-44 rounded-full sm:h-52 sm:w-52"
-                imgClassName="h-full w-full object-cover object-top"
+                loading="eager"
+                decoding="async"
+                fetchPriority="high"
+                width={208}
+                height={208}
+                className="h-44 w-44 rounded-full bg-white sm:h-52 sm:w-52"
+                imgClassName="h-full w-full object-cover object-top contrast-[1.03] saturate-[1.04]"
               />
             </div>
           </div>
