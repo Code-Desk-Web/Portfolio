@@ -3,11 +3,14 @@ export interface ProjectItem {
   title: string;
   category: string;
   description: string;
-  liveUrl: string;
+  liveUrl?: string;
   imageUrl: string;
   accentTone: string;
   floatingBadge?: string;
   tags?: string[];
+  isPending?: boolean;
+  pendingBadge?: string;
+  pendingNote?: string;
 }
 
 export interface SkillDetail {
@@ -61,7 +64,11 @@ export const FEATURED_PROJECTS: ProjectItem[] = [
     category: 'Luxury Accessories, Bags & Custom Perfumes E-Commerce',
     description:
       'Bespoke luxury e-commerce storefront featuring custom perfume curation, smooth cart architecture, and editorial product presentation.',
-    liveUrl: 'https://alba-store-nu.vercel.app/',
+    // Re-enable once Alba Store is finished:
+    // liveUrl: 'https://alba-store-nu.vercel.app/',
+    isPending: true,
+    pendingBadge: 'Pending',
+    pendingNote: 'Coming soon — currently in progress',
     imageUrl: '/src/assets/images/project_alba_store_1796817396006.jpg',
     accentTone: 'from-[#FDF2F4] via-[#FCE7F3] to-[#FFF5F7]',
   },
