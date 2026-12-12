@@ -148,6 +148,33 @@ export const SKILL_GROUPS: SkillGroup[] = [
     ],
   },
   {
+    id: 'backend',
+    title: 'Backend Development',
+    subtitle: 'Resilient server architectures, secure APIs, and scalable data layers',
+    skills: [
+      {
+        name: 'Node.js',
+        summary: 'Modular server applications and middleware pipelines built for speed and clarity.',
+      },
+      {
+        name: 'API Security & Rate Limiting',
+        summary: 'Request throttling, CORS hardening, and protective security headers.',
+      },
+      {
+        name: 'Validation & Error Handling',
+        summary: 'Strict request schema checks and centralized, predictable error responses.',
+      },
+      {
+        name: 'Authentication & Authorization (JWT / OAuth)',
+        summary: 'Stateless token sessions, OAuth flows, and role-based access control.',
+      },
+      {
+        name: 'Deployment & Environment Variables',
+        summary: 'Production server configuration, secret isolation, and reliable cloud releases.',
+      },
+    ],
+  },
+  {
     id: 'ui-motion',
     title: 'UI/UX & Motion',
     subtitle: 'Editorial hierarchy paired with purposeful micro-interactions',

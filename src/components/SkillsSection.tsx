@@ -49,6 +49,8 @@ export function SkillsSection() {
             const activeSkillName = selectedSkills[group.id];
             const activeSkill =
               group.skills.find((item) => item.name === activeSkillName) ?? group.skills[0];
+            const isCenteredLastOdd =
+              SKILL_GROUPS.length % 2 === 1 && groupIndex === SKILL_GROUPS.length - 1;
 
             return (
               <motion.div
@@ -61,7 +63,11 @@ export function SkillsSection() {
                   delay: groupIndex * 0.08,
                   ease: [0.16, 1, 0.3, 1],
                 }}
-                className="flex flex-col justify-between rounded-3xl border border-[rgba(244,114,182,0.2)] bg-white/90 p-7 shadow-[0_14px_38px_-18px_rgba(31,23,42,0.06)] backdrop-blur-sm transition-all duration-300 hover:border-[rgba(244,114,182,0.36)] hover:shadow-[0_20px_50px_-16px_rgba(244,114,182,0.22)] sm:p-8"
+                className={`flex flex-col justify-between rounded-3xl border border-[rgba(244,114,182,0.2)] bg-white/90 p-7 shadow-[0_14px_38px_-18px_rgba(31,23,42,0.06)] backdrop-blur-sm transition-all duration-300 hover:border-[rgba(244,114,182,0.36)] hover:shadow-[0_20px_50px_-16px_rgba(244,114,182,0.22)] sm:p-8 ${
+                  isCenteredLastOdd
+                    ? 'md:col-span-2 md:mx-auto md:w-[calc(50%-0.75rem)] lg:w-[calc(50%-1rem)]'
+                    : ''
+                }`}
               >
                 <div>
                   <h3 className="font-display text-2xl font-semibold tracking-tight text-[#1F172A]">
@@ -81,7 +87,7 @@ export function SkillsSection() {
                           type="button"
                           onClick={() => handleSelectSkill(group.id, skill.name)}
                           aria-pressed={isSelected}
-                          className={`min-h-[40px] rounded-full border px-4 py-2 text-xs font-medium whitespace-nowrap shrink-0 transition-all duration-200 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#EC4899] sm:text-[13px] ${
+                          className={`min-h-[40px] max-w-full rounded-full border px-4 py-2 text-center text-xs font-medium leading-snug shrink-0 transition-all duration-200 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#EC4899] sm:whitespace-nowrap sm:text-[13px] ${
                             isSelected
                               ? 'border-[#F472B6] bg-[#FDF2F4] text-[#BE185D] shadow-[0_6px_18px_-6px_rgba(236,72,153,0.35)]'
                               : 'border-[rgba(244,114,182,0.2)] bg-white text-[#334155] hover:border-[rgba(244,114,182,0.45)] hover:bg-[#FDF2F4]/60 hover:text-[#1F172A]'
