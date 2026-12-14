@@ -64,7 +64,7 @@ export const FEATURED_PROJECTS: ProjectItem[] = [
     category: 'An elegant online boutique for curated makeup and beauty essentials.',
     description:
       'An elegant online boutique for curated makeup and beauty essentials.',
-    liveUrl: 'https://flora-store-code-b6c4.vercel.app/',
+    liveUrl: 'https://flora-store-eta.vercel.app/',
     imageUrl: '/src/assets/images/project_flora_cosmetics_1797289765932.jpg',
     accentTone: 'from-[#FDF2F4] via-[#FCE7F3] to-[#FFF5F7]',
   },
