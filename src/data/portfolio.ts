@@ -59,38 +59,14 @@ export const NAV_LINKS: NavLinkItem[] = [
 
 export const FEATURED_PROJECTS: ProjectItem[] = [
   {
-    id: 'alba-store',
-    title: 'Alba Store',
-    category: 'Luxury Accessories, Bags & Custom Perfumes E-Commerce',
+    id: 'flora-store',
+    title: 'Flora Store',
+    category: 'An elegant online boutique for curated makeup and beauty essentials.',
     description:
-      'Bespoke luxury e-commerce storefront featuring custom perfume curation, smooth cart architecture, and editorial product presentation.',
-    // Re-enable once Alba Store is finished:
-    // liveUrl: 'https://alba-store-nu.vercel.app/',
-    isPending: true,
-    pendingBadge: 'Pending',
-    pendingNote: 'Coming soon — currently in progress',
-    imageUrl: '/src/assets/images/project_alba_store_1796817396006.jpg',
+      'An elegant online boutique for curated makeup and beauty essentials.',
+    liveUrl: 'https://flora-store-code-b6c4.vercel.app/',
+    imageUrl: '/src/assets/images/project_flora_cosmetics_1797289765932.jpg',
     accentTone: 'from-[#FDF2F4] via-[#FCE7F3] to-[#FFF5F7]',
-  },
-  {
-    id: 'lumina-beauty',
-    title: 'Lumina Beauty',
-    category: 'Modern Cosmetics & Skincare Storefront',
-    description:
-      'Elevated beauty retail experience designed around luminous product photography, intuitive shade & formula discovery, and high-converting checkout.',
-    liveUrl: 'https://lumina-shade-and-glow.vercel.app/',
-    imageUrl: '/src/assets/images/project_lumina_rose_gold_marble_1796828007944.jpg',
-    accentTone: 'from-[#FFF1F5] via-[#FDF2F4] to-[#FCE7F3]',
-  },
-  {
-    id: 'happiness-company',
-    title: 'Happiness Company',
-    category: 'Luxury Resort Entertainment & Beach Holidays',
-    description:
-      'Vibrant, sun-drenched resort entertainment and coastal holiday experience blending serene turquoise aesthetics with joyful activity discovery.',
-    liveUrl: 'https://code-desk-web.github.io/Happiness-Company/',
-    imageUrl: '/src/assets/images/project_happiness_center_bokeh_1796827779550.jpg',
-    accentTone: 'from-[#E0F7FA] via-[#FDF2F4] to-[#FCE7F3]',
   },
   {
     id: 'daily-messages',
@@ -103,6 +79,26 @@ export const FEATURED_PROJECTS: ProjectItem[] = [
     accentTone: 'from-[#FFF5F7] via-[#FDF2F4] to-[#FCE7F3]',
   },
   {
+    id: 'happiness-company',
+    title: 'Happiness Company',
+    category: 'Luxury Resort Entertainment & Beach Holidays',
+    description:
+      'Vibrant, sun-drenched resort entertainment and coastal holiday experience blending serene turquoise aesthetics with joyful activity discovery.',
+    liveUrl: 'https://code-desk-web.github.io/Happiness-Company/',
+    imageUrl: '/src/assets/images/project_happiness_center_bokeh_1796827779550.jpg',
+    accentTone: 'from-[#E0F7FA] via-[#FDF2F4] to-[#FCE7F3]',
+  },
+  {
+    id: 'lumina-beauty',
+    title: 'Lumina Beauty',
+    category: 'Modern Cosmetics & Skincare Storefront',
+    description:
+      'Elevated beauty retail experience designed around luminous product photography, intuitive shade & formula discovery, and high-converting checkout.',
+    liveUrl: 'https://lumina-shade-and-glow.vercel.app/',
+    imageUrl: '/src/assets/images/project_lumina_rose_gold_marble_1796828007944.jpg',
+    accentTone: 'from-[#FFF1F5] via-[#FDF2F4] to-[#FCE7F3]',
+  },
+  {
     id: 'starlight-catcher',
     title: 'Starlight Catcher — Interactive Web Game',
     category: 'Dreamy Night-Sky Browser Game',
@@ -112,6 +108,20 @@ export const FEATURED_PROJECTS: ProjectItem[] = [
     imageUrl: '/src/assets/images/project_starlight_catcher_1796906765034.jpg',
     accentTone: 'from-[#1E1B4B] via-[#312E81] to-[#FCE7F3]',
     tags: ['React', 'HTML5 Canvas', 'Game Logic'],
+  },
+  {
+    id: 'alba-store',
+    title: 'Alba Store',
+    category: 'Luxury Accessories, Bags & Custom Perfumes E-Commerce',
+    description:
+      'Bespoke luxury e-commerce storefront featuring custom perfume curation, smooth cart architecture, and editorial product presentation.',
+    // Re-enable once Alba Store is finished:
+    // liveUrl: 'https://alba-store-nu.vercel.app/',
+    isPending: true,
+    pendingBadge: 'Pending',
+    pendingNote: 'Coming soon — currently in progress',
+    imageUrl: '/src/assets/images/project_alba_store_1796817396006.jpg',
+    accentTone: 'from-[#FDF2F4] via-[#FCE7F3] to-[#FFF5F7]',
   },
 ];
 
