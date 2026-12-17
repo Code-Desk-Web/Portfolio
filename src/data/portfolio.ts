@@ -84,7 +84,7 @@ export const FEATURED_PROJECTS: ProjectItem[] = [
     category: 'Luxury Resort Entertainment & Beach Holidays',
     description:
       'Vibrant, sun-drenched resort entertainment and coastal holiday experience blending serene turquoise aesthetics with joyful activity discovery.',
-    liveUrl: 'https://code-desk-web.github.io/Happiness-Company/',
+    liveUrl: 'https://happiness-company.pages.dev/',
     imageUrl: '/src/assets/images/project_happiness_center_bokeh_1796827779550.jpg',
     accentTone: 'from-[#E0F7FA] via-[#FDF2F4] to-[#FCE7F3]',
   },
